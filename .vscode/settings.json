@@ -1,0 +1,8 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/3145847d-9c77-4b48-a39e-5e216228763d/resourceGroups/appsvc_linux_centralus/providers/Microsoft.Web/sites/webangular12",
+    "appService.deploySubpath": "dist\\angular2904",
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ]
+}
